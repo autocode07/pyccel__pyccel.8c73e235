@@ -747,6 +747,7 @@ class CCodePrinter(CodePrinter):
         return 'bool'
 
     def _print_NativeInteger(self, expr):
+        self._additional_imports.add('stdint')
         return 'int'
 
     def _print_NativeReal(self, expr):
